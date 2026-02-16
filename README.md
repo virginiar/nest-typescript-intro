@@ -1,6 +1,8 @@
 # Introducción a TypeScrypt para Nest
 Repositorio de introducción TypeScript para Nest basado en el curso de "Nest Desarrollo Backend escalable con Node" de DevTalles en Udemy.
 
+Se utiliza la API [PokeApi](https://pokeapi.co/).
+
 ## Aspectos revisados
 - Tipos básicos
 - Objetos e intefaces
@@ -19,3 +21,13 @@ Iniciar la aplicación con `npm run dev -- --port 3000`.
 
 Cada apartado está reflejado en un archivo en el directorio `bases`.
 Para alternar entre los diferentes apartados, quitar el comentario correspondiente en `main.ts`.
+
+## Librerías
+Para instalar [Axios](https://axios-http.com/):
+ ```bash
+npm install axios
+```
+
+Se utiliza la API [PokeApi](https://pokeapi.co/).
+
+También la extensión [Paste JSON as Code](https://app.quicktype.io/).

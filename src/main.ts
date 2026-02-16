@@ -2,7 +2,8 @@ import './style.css';
 
 // import { name, age } from './bases/01-types.ts';
 // import { bulbasaur, pokemonIds, pokemons } from './bases/02-objects';
-import { charmander } from './bases/03-classes';
+// import { charmander } from './bases/03-classes';
+import { charmander } from './bases/04-injection';
 
 // 01-types.ts
 /* document.querySelector<HTMLDivElement>('#app')!.innerHTML = `

@@ -1,5 +1,5 @@
 import axios from "axios";
-import type { Move, PokeapiResponse } from "../interaces/pokeapi-response.interface";
+import type { Move, PokeapiResponse } from "../interfaces/pokeapi-response.interface";
 
 export class Pokemon {
     // Properties

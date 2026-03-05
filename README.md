@@ -1,5 +1,5 @@
 # Introducción a TypeScrypt para Nest
-Repositorio de introducción TypeScript para Nest basado en el curso de "Nest Desarrollo Backend escalable con Node" de DevTalles en Udemy.
+Repositorio de introducción TypeScript para Nest basado en el curso de "Nest Desarrollo Backend escalable con Node" de [DevTalles](https://cursos.devtalles.com/) en Udemy.
 
 Se utiliza la API [PokeApi](https://pokeapi.co/).
 
